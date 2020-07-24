@@ -12,10 +12,10 @@ Clone the repository
 
 `git clone https://github.com/soumyaa1804/PathFinding-Visualization.git`
 
-Run on VScode live-server or run:
+Run on VScode live-server or run to running on localhost [port 8080](http://localhost:8080/):
 
 `python -m SimpleHTTPServer 8080`
 
-to running on localhost [port 8080](http://localhost:8080/)
+
 
 
