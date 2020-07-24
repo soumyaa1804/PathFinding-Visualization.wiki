@@ -23,7 +23,7 @@ Activate VScode live-server at the root directory or run the following command o
 
 **src**: all the javascript files
 
-**styles**: contains only one file, main.css
+**styles**: contains one file, main.css for css styling
 
 **index.html**: Entry point
 
