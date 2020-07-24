@@ -20,7 +20,7 @@ export const totalCols = Math.floor(width / cellSize) - 1;
 
 For background, a javascript library is used, called, [particles.js](https://github.com/VincentGarreau/particles.js/)
 
-Files `src/partcles.js` and `src/app.js` are used to add the library.
+Files `src/partcles.js` and `src/app.js` are used to add the libraries.
 
 ### 3. Draggable Instruction and Algorithm bar.
 
@@ -60,6 +60,28 @@ If 'Allow diagonals' is checked, the loop will iterate a length of 8 to generate
 
 Code [link](https://github.com/soumyaa1804/PathFinding-Visualization/blob/master/src/utility.js#L186-L244) in file `src/utility.js`
 
+### 3. Timer and Distance count in each algorithm
+A timer is added to each algorithm to compare the time taken to reach from start point to the endpoint by different algorithms. The logic used in timer is that the difference between two timestamps in javascript Date() class returns the difference in time in milliseconds which is converted to minutes, seconds and milliseconds.
+
+Example:
+```
+let startTime = new Date();
+> undefined
+let now = new Date();
+> undefined
+
+// diff is difference of time in milliseconds
+let diff = now - startTime;
+> 14475
+```
+File `src/timer.js`
+
+The `Distance Count` is the distance of the shortest path formed from the endpoint to start point. It increments in real-time as the shortest path backtracks from the end node to the start node and then updates using [countLength()](https://github.com/soumyaa1804/PathFinding-Visualization/blob/master/src/utility.js#L162-L184) function.
+
+Code [link](https://github.com/soumyaa1804/PathFinding-Visualization/blob/master/src/utility.js#L286-L289)
+
+### 4. Reset start node and end node
+The user can click and drag the start and end node to reset their positions.
 
 
 
