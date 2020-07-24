@@ -11,4 +11,4 @@ It is an uninformed searching algorithm.
 
 - **Optimality**: BFS is optimal as long as the costs of all edges are equal.
 
-Code file: `src/BFS.js`
+Code file: [src/BFS.js](https://github.com/soumyaa1804/PathFinding-Visualization/blob/master/src/BFS.js)
