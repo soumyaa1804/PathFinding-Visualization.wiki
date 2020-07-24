@@ -81,7 +81,7 @@ The `Distance Count` is the distance of the shortest path formed from the endpoi
 Code [link](https://github.com/soumyaa1804/PathFinding-Visualization/blob/master/src/utility.js#L286-L289)
 
 ### 4. Reset start node and end node
-The user can click and drag the start and end node to reset their positions.
+The user can click and drag the start and end node to reset their position.
 
 
 
