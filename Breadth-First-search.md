@@ -5,10 +5,10 @@ Breadth-first search (BFS) is an algorithm for traversing or searching tree or g
 It is an uninformed searching algorithm. 
 > An uninformed searching algorithm has no additional information on the goal node other than the one provided in the problem definition. The plans to reach the goal state from the start state differ only by the order and/or length of actions. Uninformed search is also called Blind search.
 
-- Space complexity: Equivalent to how large can the fringe get. S(n) = O(n^s) where n is branching factor and s is the depth of search.
+- **Space complexity**: Equivalent to how large can the fringe get. S(n) = O(n^s) where n is branching factor and s is the depth of search.
 
-- Completeness: BFS is complete, meaning for a given search tree, BFS will come up with a solution if it exists.
+- **Completeness**: BFS is complete, meaning for a given search tree, BFS will come up with a solution if it exists.
 
-- Optimality: BFS is optimal as long as the costs of all edges are equal.
+- **Optimality**: BFS is optimal as long as the costs of all edges are equal.
 
 Code file: `src/BFS.js`
