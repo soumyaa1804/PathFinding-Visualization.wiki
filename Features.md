@@ -20,7 +20,7 @@ export const totalCols = Math.floor(width / cellSize) - 1;
 
 For background, a javascript library is used, called, [particles.js](https://github.com/VincentGarreau/particles.js/)
 
-Files `src/partcles.js` and `src/app.js` are used to add the libraries.
+Files `src/partcles.js` and `src/app.js` are used to add the library.
 
 ### 3. Draggable Instruction and Algorithm bar.
 
